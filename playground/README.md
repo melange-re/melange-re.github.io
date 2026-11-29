@@ -11,9 +11,6 @@ make install
 make build-playground-assets
 ```
 
-The Make targets build the vendored Melange compiler and standard library before
-building ReasonReact. This ordering is required for clean workspace builds.
-
 Then, can work on the playground with:
 
 ```bash
